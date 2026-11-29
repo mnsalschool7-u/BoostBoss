@@ -405,6 +405,40 @@ blockquote {
 .context-topics h3{font-size:21px}
 .advisor details{font-size:14px}
 @media(max-width:760px){.context-section{padding-block:48px}.context-steps,.context-topics{grid-template-columns:1fr;gap:24px}.context-band{padding-block:48px}}
+/* The homepage carries the opening's navy identity throughout.
+   Workspace pages retain their light, document-oriented surfaces. */
+.homepage {
+  --paper: #071624;
+  --ink: #edf3f8;
+  --muted: #b0c2d0;
+  --line: #2b4051;
+  --soft: #0c1d2c;
+  --white: #102331;
+  --accent: #8ebcda;
+  background: var(--paper);
+  color: var(--ink);
+  color-scheme: dark;
+}
+.homepage .intro { color: var(--muted); }
+.homepage .eyebrow,
+.homepage .index { color: #98b4c7; }
+.homepage .platform-section,
+.homepage .context-band,
+.homepage .infrastructure { background: var(--paper); }
+.homepage .product-row {
+  background: var(--white);
+  border-color: #304756;
+}
+.homepage .product-row:hover { background: #152b3b; }
+.homepage .text-link { border-color: #617d91; color: #e3edf4; }
+.homepage .text-link:hover { color: var(--accent); }
+.homepage .partner-logo {
+  background: #f7f9fb;
+  padding: 12px 16px;
+  border-radius: 8px;
+  max-width: 212px;
+}
+.homepage .skip-link { background: #fff; color: #102b3b; }
 /* Compact controls and evidence oriented results. */
 .workspace-grid > * {
   min-width: 0;
