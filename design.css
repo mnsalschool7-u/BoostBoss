@@ -408,6 +408,7 @@ blockquote {
 /* The homepage carries the opening's navy identity throughout.
    Workspace pages retain their light, document-oriented surfaces. */
 .homepage {
+  --site-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --paper: #071624;
   --ink: #edf3f8;
   --muted: #b0c2d0;
@@ -418,7 +419,38 @@ blockquote {
   background: var(--paper);
   color: var(--ink);
   color-scheme: dark;
+  font-family: var(--site-font);
+  font-size: 16px;
+  line-height: 1.65;
 }
+.homepage h1,
+.homepage h2,
+.homepage h3 {
+  font-family: var(--site-font);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.homepage h1 { font-size: clamp(42px, 4.6vw, 64px); line-height: 1.12; }
+.homepage h2 { font-size: clamp(30px, 3vw, 40px); line-height: 1.2; }
+.homepage h3 { font-size: 24px; line-height: 1.3; }
+.homepage .eyebrow,
+.homepage .index,
+.homepage .sheet-top,
+.homepage .sheet-bottom {
+  font-family: var(--site-font);
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+.homepage .route-points small { font-size: 12px; letter-spacing: 0.06em; }
+.homepage .route-points strong { font-size: 24px; font-weight: 500; letter-spacing: -0.02em; }
+.homepage .intro,
+.homepage .landing-hero .intro { font-size: 18px; line-height: 1.65; }
+.homepage .section-intro > p:last-child { font-size: 16px; }
+.homepage .wordmark { font-weight: 600; letter-spacing: 0.07em; }
+.homepage .mini-ledger { font-size: 13px; }
+.homepage .mini-ledger b { font-size: 12px; }
 .homepage .intro { color: var(--muted); }
 .homepage .eyebrow,
 .homepage .index { color: #98b4c7; }
