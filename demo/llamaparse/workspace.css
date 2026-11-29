@@ -1,4 +1,33 @@
 /* Classification inherits shared Pequod tokens while retaining existing API and DOM hooks. */
+.demo-review-steps {
+  width: min(1240px, calc(100% - 96px));
+  margin: 0 auto 36px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.demo-review-steps article {
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.demo-review-steps svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 18px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.demo-review-steps h2 { font-size: 20px; margin: 0 0 10px; }
+.demo-review-steps p { font-size: 15px; line-height: 1.65; color: var(--muted); margin: 0; }
+@media (max-width: 760px) {
+  .demo-review-steps { width: calc(100% - 32px); grid-template-columns: 1fr; gap: 12px; }
+}
 .demo-walkthrough {
   width: min(1240px, calc(100% - 96px));
   margin: 0 auto 36px;
