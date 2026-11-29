@@ -81,7 +81,7 @@
   margin-inline: auto;
 }
 .panel {
-  border-radius: 3px;
+  border-radius: 12px;
   background: white;
   box-shadow: none;
   border-color: var(--line);
@@ -104,9 +104,9 @@
   letter-spacing: 0.08em;
 }
 .drop-zone {
-  background: #f6f8f4;
-  border: 1px dashed #9aaea3;
-  border-radius: 3px;
+  background: var(--soft);
+  border: 1px dashed #8aa6b9;
+  border-radius: 10px;
   min-height: 180px;
 }
 .drop-zone::after {
@@ -115,13 +115,13 @@
 .drop-icon {
   background: var(--soft);
   color: var(--accent);
-  border-radius: 3px;
+  border-radius: 8px;
 }
 .drop-zone strong {
   font-size: 17px;
 }
 .index-option {
-  border-radius: 3px;
+  border-radius: 8px;
   background: transparent;
 }
 .status-chip {
@@ -138,7 +138,7 @@
 }
 .result-facts div {
   border-radius: 0;
-  background: #f6f8f4;
+  background: var(--soft);
 }
 .record-table th,
 .record-table td {
@@ -152,7 +152,7 @@
 .product-visual-hs,
 .developer-box,
 .source-callout {
-  border-radius: 3px;
+  border-radius: 10px;
   box-shadow: none;
 }
 .demo-footer {
