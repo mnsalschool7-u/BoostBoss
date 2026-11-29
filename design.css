@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+
 /* Shared tokens and primitives for the public site and product workspaces. */
 :root {
   --ink: #102b3b;
@@ -10,6 +12,7 @@
   --soft: #edf3f7;
   --danger: #9e372d;
   --container: 1240px;
+  --font-sans: "Manrope", "Helvetica Neue", Arial, sans-serif;
   color-scheme: light;
 }
 * {
@@ -19,7 +22,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-sans);
   font-size: 15px;
   line-height: 1.65;
 }
@@ -131,7 +134,7 @@ summary:focus-visible {
 }
 .eyebrow,
 .index {
-  font: 600 11px/1.5 Inter, "Helvetica Neue", Arial, sans-serif;
+  font: 500 11px/1.5 var(--font-sans);
   letter-spacing: 0.09em;
   color: var(--muted);
 }
@@ -408,7 +411,7 @@ blockquote {
 /* The homepage carries the opening's navy identity throughout.
    Workspace pages retain their light, document-oriented surfaces. */
 .homepage {
-  --site-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --site-font: var(--font-sans);
   --paper: #071624;
   --ink: #edf3f8;
   --muted: #b0c2d0;
@@ -427,8 +430,8 @@ blockquote {
 .homepage h2,
 .homepage h3 {
   font-family: var(--site-font);
-  font-weight: 600;
-  letter-spacing: -0.025em;
+  font-weight: 500;
+  letter-spacing: -0.035em;
 }
 .homepage h1 { font-size: clamp(42px, 4.6vw, 64px); line-height: 1.12; }
 .homepage h2 { font-size: clamp(30px, 3vw, 40px); line-height: 1.2; }
@@ -448,7 +451,7 @@ blockquote {
 .homepage .intro,
 .homepage .landing-hero .intro { font-size: 18px; line-height: 1.65; }
 .homepage .section-intro > p:last-child { font-size: 16px; }
-.homepage .wordmark { font-weight: 600; letter-spacing: 0.07em; }
+.homepage .wordmark { font-weight: 600; letter-spacing: 0.1em; }
 .homepage .mini-ledger { font-size: 13px; }
 .homepage .mini-ledger b { font-size: 12px; }
 .homepage .intro { color: var(--muted); }

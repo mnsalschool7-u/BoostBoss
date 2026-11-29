@@ -65,7 +65,7 @@
   flex-wrap: wrap;
 }
 .llamaparse-page {
-  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-sans);
   background: var(--paper);
 }
 .demo-header {
