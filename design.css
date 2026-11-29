@@ -471,6 +471,46 @@ blockquote {
   max-width: 212px;
 }
 .homepage .skip-link { background: #fff; color: #102b3b; }
+/* Product-led homepage hierarchy: bounded reading widths and quieter furniture. */
+.homepage .wrap { width: min(1160px, calc(100% - 96px)); }
+.homepage .masthead { padding-inline: max(48px, calc((100% - 1160px) / 2)); }
+.homepage .landing-hero { grid-template-columns: 1.15fr 1fr; gap: 72px; padding-block: 76px; }
+.homepage h1 { font-size: clamp(38px, 4vw, 54px); line-height: 1.16; }
+.homepage h2 { font-size: clamp(28px, 2.5vw, 34px); }
+.homepage h3 { font-size: 22px; }
+.homepage .landing-hero .intro { max-width: 510px; font-size: 17px; }
+.homepage .workflow-overview { padding: 0; border-radius: 10px; overflow: hidden; }
+.workflow-overview .sheet-top,
+.workflow-overview .sheet-bottom { padding: 18px 24px; margin: 0; font-size: 12px; letter-spacing: 0; }
+.workflow-entry { display: block; padding: 24px; text-decoration: none; }
+.workflow-entry + .workflow-entry { border-top: 1px solid var(--line); }
+.workflow-entry:hover { background: #172e3f; }
+.workflow-entry strong { display: block; font-size: 21px; font-weight: 500; margin: 9px 0; letter-spacing: -0.02em; }
+.workflow-entry p { font-size: 14px; color: var(--muted); line-height: 1.6; margin-bottom: 18px; }
+.workflow-meta { display: flex; gap: 16px; color: #8ebcda; font-size: 12px; }
+.workflow-meta span { border-left: 1px solid #40545d; padding-left: 16px; }
+.homepage .context-section,
+.homepage .story,
+.homepage .advisor { padding-block: 64px; }
+.homepage .platform-section,
+.homepage .context-band,
+.homepage .infrastructure { padding-block: 64px; }
+.homepage .context-steps { gap: 28px 64px; margin-top: 32px; }
+.homepage .context-topics { gap: 20px 64px; }
+.homepage .product-row { padding: 28px; border-radius: 10px; }
+.homepage blockquote { font-size: 20px; max-width: 740px; }
+@media (max-width: 950px) {
+  .homepage .landing-hero { grid-template-columns: 1fr; gap: 36px; }
+  .homepage .workflow-overview { max-width: none; }
+}
+@media (max-width: 760px) {
+  .homepage .wrap { width: calc(100% - 40px); }
+  .homepage .masthead { padding-inline: 20px; }
+  .homepage .landing-hero { padding-block: 44px; }
+  .homepage .context-section, .homepage .story, .homepage .advisor,
+  .homepage .platform-section, .homepage .context-band, .homepage .infrastructure { padding-block: 44px; }
+  .homepage .product-row { padding: 22px; }
+}
 /* Compact controls and evidence oriented results. */
 .workspace-grid > * {
   min-width: 0;
