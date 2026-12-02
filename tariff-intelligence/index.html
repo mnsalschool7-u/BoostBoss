@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tariff Intelligence | Pequod AI</title>
+  <meta name="description" content="Explore the illustrative financial impact of HS classification with Pequod AI's interactive tariff comparison." />
+  <link rel="stylesheet" href="../design.css" />
+  <link rel="stylesheet" href="tariff.css" />
+  <script type="module" src="tariff.js"></script>
+</head>
+<body class="tariff-page">
+  <main class="intelligence">
+    <!-- The presentation canvas maintains a landscape investor-slide composition. -->
+    <section class="tariff-canvas" aria-labelledby="page-title">
+      <header class="canvas-header">
+        <a class="tariff-brand" href="../" aria-label="Pequod AI home"><img src="../assets/pequod-logo-mark.png" alt="" />PEQUOD <span>AI</span></a>
+        <span class="scenario-label">TARIFF INTELLIGENCE <i></i> ILLUSTRATIVE SCENARIO</span>
+        <button id="presentation" type="button" aria-pressed="false" title="Toggle presentation mode. Press Escape to exit."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg><span>Present</span></button>
+      </header>
+      <div class="canvas-heading">
+        <div><h1 id="page-title">Don't Pay More Than You Owe.</h1><p>AI-powered tariff intelligence &amp; HS classification.</p></div>
+        <div class="shipment-tag"><span>COMMERCIAL SHIPMENT VALUE</span><strong id="shipment-value">$100,000</strong><small>Same shipment. Two classification scenarios.</small></div>
+      </div>
+
+      <!-- Both scenarios are assumptions, never an assertion of a legally valid lower code. -->
+      <div class="comparison">
+        <article class="duty-panel original">
+          <div class="panel-kicker"><span class="signal"></span>ORIGINAL HS CLASSIFICATION</div>
+          <div class="rate-row"><span>Applied tariff rate</span><strong id="original-rate-label">15%</strong></div>
+          <span class="metric-label">Total import duties</span>
+          <strong class="duty-amount" id="original-duty">$15,000</strong>
+          <div class="panel-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 10 18H2zM12 9v5m0 3h.01"/></svg>Potential classification discrepancy detected</div>
+        </article>
+        <div class="analysis-flow" aria-label="Pequod document analysis">
+          <span class="flow-line"></span>
+          <div class="analysis-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h10l5 5v19H9zM19 4v6h5M13 15h7M13 19h7M13 23h4"/></svg><span class="scan-line"></span></div>
+          <span class="flow-line"></span>
+          <span class="analysis-label">PEQUOD AI<br /><small>Evidence review</small></span>
+        </div>
+        <article class="duty-panel corrected">
+          <div class="panel-kicker"><span class="signal"></span>CORRECTED HS CLASSIFICATION</div>
+          <div class="rate-row"><span>Applicable tariff rate</span><strong id="corrected-rate-label">5%</strong></div>
+          <span class="metric-label">Total import duties</span>
+          <strong class="duty-amount" id="corrected-duty">$5,000</strong>
+          <div class="panel-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>Recommended classification, subject to broker verification</div>
+        </article>
+      </div>
+
+      <div class="impact-row">
+        <section class="savings-block" aria-labelledby="savings-label"><strong id="savings">$10,000</strong><h2 id="savings-label">Potential tariff savings per shipment</h2><span class="reduction" id="reduction">66.7% reduction in import duties</span></section>
+        <section class="expenditure" aria-label="Import duty expenditure comparison">
+          <h2>IMPORT DUTY EXPENDITURE</h2>
+          <div class="bar-row"><span>Original</span><div class="bar-track"><div class="bar original-bar" id="original-bar"></div></div><strong id="original-bar-value">$15,000</strong></div>
+          <div class="bar-row"><span>Corrected</span><div class="bar-track"><div class="bar corrected-bar" id="corrected-bar"></div></div><strong id="corrected-bar-value">$5,000</strong></div>
+        </section>
+        <section class="annual-block"><span>PROJECTED ANNUAL SAVINGS</span><strong id="annual">$120,000</strong><p id="annual-context">1 shipment/month · 12 shipments/year</p></section>
+      </div>
+
+      <footer class="canvas-footer">
+        <div class="capabilities">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h12v18H4zM8 7h4M8 11h3m4 3 2 2 5-5"/></svg>HS Classification Verification</span><i></i>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 16v-5m7 5V5m7 11V8"/></svg>Tariff Intelligence</span><i></i>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 7 6 6 4-4 6 8m-6 0h6v-6"/></svg>Duty Optimization</span>
+        </div>
+        <p class="disclaimer">Illustrative figures only. Actual duties depend on applicable customs regulations, origin, valuation, and additional measures. Classification recommendations require verification. A lower rate is valid only when supported by the product's correct legal classification.</p>
+      </footer>
+    </section>
+
+    <!-- Inputs remain outside the presentation canvas and never transmit shipment data. -->
+    <form class="assumptions" id="assumptions" novalidate>
+      <div class="assumptions-title"><h2>Explore the impact</h2><p>Adjust the illustrative assumptions.</p><button type="button" id="reset">Reset scenario</button></div>
+      <label>Commercial shipment value <span>USD</span><input id="value" name="value" type="number" min="0" max="1000000000000" step="any" value="100000" required /></label>
+      <label>Original tariff rate <span>%</span><input id="originalRate" name="originalRate" type="number" min="0" max="1000" step="any" value="15" required /></label>
+      <label>Corrected tariff rate <span>%</span><input id="correctedRate" name="correctedRate" type="number" min="0" max="1000" step="any" value="5" required /></label>
+      <label>Monthly shipments <span>VOLUME</span><input id="volume" name="volume" type="number" min="0" max="1000000" step="1" value="1" required /></label>
+      <p id="input-error" role="alert" hidden></p>
+      <p class="model-note">Scenario calculator, not a live classification result. Annual projection assumes identical shipment values and rates throughout the year. Excludes fees, taxes, specific duties, and other trade measures.</p>
+    </form>
+    <p id="calculation-status" class="sr-only" role="status" aria-live="polite"></p>
+    <button type="button" id="exit-presentation" hidden>Exit presentation</button>
+  </main>
+</body>
+</html>

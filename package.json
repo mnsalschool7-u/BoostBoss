@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "node server.js",
-    "test": "node --test tests/shipsmart.test.mjs",
+    "test": "node --test tests/*.test.mjs",
     "build": "node scripts/build-site.cjs"
   },
   "dependencies": {
