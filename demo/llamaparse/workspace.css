@@ -1,4 +1,9 @@
 /* Classification inherits shared Pequod tokens while retaining existing API and DOM hooks. */
+.tariff-handoff { width: min(1240px, calc(100% - 96px)); margin: 0 auto 28px; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--soft); border: 1px solid var(--line); border-radius: 12px; }
+.tariff-handoff strong { font-size: 16px; }
+.tariff-handoff p { color: var(--muted); font-size: 13px; margin: 5px 0 0; max-width: 760px; }
+.tariff-handoff a { flex-shrink: 0; color: var(--accent); font-size: 14px; }
+@media (max-width: 760px) { .tariff-handoff { width: calc(100% - 32px); flex-direction: column; align-items: start; } }
 .demo-review-steps {
   width: min(1240px, calc(100% - 96px));
   margin: 0 auto 36px;
